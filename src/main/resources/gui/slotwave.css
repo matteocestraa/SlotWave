@@ -1,0 +1,96 @@
+.root {
+    -fx-font-family: "SF Pro Text", "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2b261e;
+}
+.page {
+    -fx-background-color: #E8E2D0;
+}
+.header {
+    -fx-border-color: transparent transparent #c8c0ac transparent;
+}
+.logo {
+    -fx-background-color: #2b261e;
+    -fx-text-fill: #E8E2D0;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 14px 4px 14px;
+    -fx-background-radius: 10px;
+}
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.subtitle {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+.muted {
+    -fx-text-fill: #786e62;
+}
+.error {
+    -fx-text-fill: #a01e1e;
+}
+.card {
+    -fx-background-color: #f4f0e4;
+    -fx-background-radius: 16px;
+    -fx-border-color: #d2caB6;
+    -fx-border-radius: 16px;
+}
+.button {
+    -fx-background-radius: 12px;
+    -fx-padding: 8px 16px 8px 16px;
+}
+.button.primary {
+    -fx-background-color: #2b261e;
+    -fx-text-fill: #f4f0e4;
+}
+.button.danger {
+    -fx-background-color: #a01e1e;
+    -fx-text-fill: white;
+}
+.button.nav {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2b261e;
+}
+.button.nav:hover {
+    -fx-underline: true;
+}
+.badge {
+    -fx-padding: 3px 10px 3px 10px;
+    -fx-background-radius: 8px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.badge-free {
+    -fx-background-color: #4c9150;
+}
+.badge-full {
+    -fx-background-color: #a01e1e;
+}
+.list-view {
+    -fx-background-radius: 10px;
+}
+.hint-ok {
+    -fx-text-fill: #3f7a43;
+}
+.hyperlink {
+    -fx-text-fill: #5a4a2e;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+.password-input .text-field {
+    -fx-padding: 6px 38px 6px 8px;
+}
+.button.eye-toggle {
+    -fx-background-color: transparent;
+    -fx-padding: 4px 6px 4px 6px;
+}
+.button.eye-toggle:hover .eye-icon {
+    -fx-fill: #2b261e;
+}
+.eye-icon {
+    -fx-fill: #786e62;
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+}
