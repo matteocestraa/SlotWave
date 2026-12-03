@@ -15,10 +15,11 @@
         <javafx.version>21.0.5</javafx.version>
         <junit.version>5.10.2</junit.version>
         <main.class>it.uniroma2.ispw.slotwave.Main</main.class>
-        <sonar.organization>CHANGE-ME</sonar.organization>
-        <sonar.projectKey>CHANGE-ME_slotwave</sonar.projectKey>
+        <sonar.organization>matteocestraa</sonar.organization>
+        <sonar.projectKey>matteocestraa_SlotWave</sonar.projectKey>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <sonar.coverage.jacoco.xmlReportPaths>${project.build.directory}/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
+        <sonar.coverage.exclusions>**/graphic/**,**/Main.java,**/dao/jdbc/**,**/mail/SmtpMailService.java</sonar.coverage.exclusions>
     </properties>
 
     <dependencies>
