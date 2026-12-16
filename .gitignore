@@ -2,4 +2,4 @@ target/
 .idea/
 *.iml
 slotwave.local.properties
-scripts/
+.DS_Store
